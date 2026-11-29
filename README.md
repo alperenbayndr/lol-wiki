@@ -4,8 +4,8 @@ SE 3355 Web Programlama Midterm Projesi - Muhammed Alperen Bayındır
 
 League of Legends için yaptığım Türkçe bir wiki sitesi. Şampiyonlar, eşyalar ve rünler Riot'un Data Dragon API'sinden çekiliyor.
 
-- Site: (Vercel linki)
-- Kod: (GitHub linki)
+- Site: https://lolpedia-alperen.netlify.app
+- Kod: https://github.com/alperenbayndr/lol-wiki
 
 ## Sayfalar
 
