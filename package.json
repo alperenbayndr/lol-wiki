@@ -1,0 +1,25 @@
+{
+  "name": "lol-wiki",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SE 3355 Midterm Project - League of Legends Wiki (React + Tailwind + Data Dragon API)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router": "^8.5.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
